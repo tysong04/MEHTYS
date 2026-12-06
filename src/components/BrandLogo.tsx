@@ -20,12 +20,16 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   animated = false,
   alt = 'MEHTYS Logo',
 }) => {
-  const dimensionStyle = typeof size === 'number' ? { width: `${size}px`, height: `${size}px` } : { width: size, height: size };
+  const paddingValue = typeof size === 'number' ? `${Math.max(2, Math.round(size * 0.05))}px` : '4px';
+  const dimensionStyle =
+    typeof size === 'number'
+      ? { width: `${size}px`, height: `${size}px`, padding: paddingValue }
+      : { width: size, height: size, padding: paddingValue };
 
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       <div 
-        className={`relative flex items-center justify-center shrink-0 aspect-square rounded-full bg-black border border-slate-700/60 shadow-lg shadow-black/50 overflow-hidden p-[6%] transition-transform duration-300 ${
+        className={`relative flex items-center justify-center shrink-0 aspect-square rounded-full bg-black border border-slate-700/60 shadow-lg shadow-black/50 overflow-hidden transition-transform duration-300 ${
           animated ? 'hover:scale-105' : ''
         }`}
         style={dimensionStyle}
