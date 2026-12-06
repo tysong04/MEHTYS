@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
             </Link>
             
             <p className="text-slate-400 text-xs sm:text-sm font-light leading-relaxed max-w-md">
-              MEHTYS is an independent, early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon, currently developing its first software products.
+              MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote.
             </p>
           </div>
 

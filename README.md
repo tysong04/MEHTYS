@@ -1,6 +1,6 @@
 # MEHTYS — Early-Stage Technology Venture
 
-Official website for **MEHTYS**, an independent, early-stage technology venture founded by **TYSON GARFIELD** and **AJMERI KHATOON**, currently developing its first software products.
+Official website for **MEHTYS**, an independent, early-stage technology venture founded by **TYSON GARFIELD** and **AJMERI KHATOON**, building practical software products.
 
 ---
 
@@ -11,12 +11,12 @@ Official website for **MEHTYS**, an independent, early-stage technology venture 
 
 ---
 
-## 📦 Products in Development
+## 📦 Live Products
 
-The MEHTYS public platform showcases only two focused products currently in active development:
+The MEHTYS public platform showcases two live software products:
 
-- **MTCodeBridge (MTCB)** *(In Development)*: A developer tool designed to translate code between programming languages while helping users understand the translated output. ([Launch MTCodeBridge](https://mehtys-code-bridge.techeo.workers.dev/))
-- **MTnote** *(In Development)*: A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations. ([Launch MTnote](https://mtnote.techeo.workers.dev/))
+- **MTCodeBridge (MTCB)** *(Live)*: A developer tool designed to translate code between programming languages while helping users understand the translated output. ([Launch MTCodeBridge](https://mehtys-code-bridge.techeo.workers.dev/))
+- **MTnote** *(Live)*: A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations. ([Launch MTnote](https://mtnote.techeo.workers.dev/))
 
 ---
 

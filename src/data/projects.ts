@@ -4,7 +4,7 @@ export interface ProductItem {
   acronym?: string;
   category: string;
   description: string;
-  status: 'In Development' | 'Prototype' | 'Research' | 'Planned';
+  status: 'Live' | 'In Development' | 'Prototype' | 'Research' | 'Planned';
   url: string;
 }
 
@@ -15,7 +15,7 @@ export const productsData: ProductItem[] = [
     acronym: 'MTCB',
     category: 'Developer Tool',
     description: 'A developer tool designed to translate code between programming languages while helping users understand the translated output.',
-    status: 'In Development',
+    status: 'Live',
     url: 'https://mehtys-code-bridge.techeo.workers.dev/',
   },
   {
@@ -23,7 +23,7 @@ export const productsData: ProductItem[] = [
     name: 'MTnote',
     category: 'Knowledge Organizer',
     description: 'A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations.',
-    status: 'In Development',
+    status: 'Live',
     url: 'https://mtnote.techeo.workers.dev/',
   },
 ];

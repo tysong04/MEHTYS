@@ -7,7 +7,7 @@
     <!-- Primary Meta Tags -->
     <title>MEHTYS | Early-Stage Technology Venture</title>
     <meta name="title" content="MEHTYS | Early-Stage Technology Venture" />
-    <meta name="description" content="MEHTYS is an independent, early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon, building useful software products and practical digital tools." />
+    <meta name="description" content="MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote." />
     <meta name="keywords" content="MEHTYS, MTCodeBridge, MTCB, MTnote, technology venture, developer tools, knowledge organizer, Tyson Garfield, Ajmeri Khatoon" />
     <meta name="author" content="MEHTYS" />
     <meta name="robots" content="index, follow" />
@@ -19,16 +19,19 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://mehtys.techeo.workers.dev/" />
     <meta property="og:title" content="MEHTYS | Early-Stage Technology Venture" />
-    <meta property="og:description" content="Independent, early-stage technology venture developing practical software products and accessible digital tools." />
+    <meta property="og:description" content="MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote." />
     <meta property="og:image" content="https://mehtys.techeo.workers.dev/mehtys-logo.jpeg" />
+    <meta property="og:image:alt" content="MEHTYS Logo" />
     <meta property="og:site_name" content="MEHTYS" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://mehtys.techeo.workers.dev/" />
-    <meta property="twitter:title" content="MEHTYS | Early-Stage Technology Venture" />
-    <meta property="twitter:description" content="Independent, early-stage technology venture developing practical software products and accessible digital tools." />
-    <meta property="twitter:image" content="https://mehtys.techeo.workers.dev/mehtys-logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://mehtys.techeo.workers.dev/" />
+    <meta name="twitter:title" content="MEHTYS | Early-Stage Technology Venture" />
+    <meta name="twitter:description" content="MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote." />
+    <meta name="twitter:image" content="https://mehtys.techeo.workers.dev/mehtys-logo.jpeg" />
+    <meta name="twitter:image:alt" content="MEHTYS Logo" />
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="/mehtys-logo.jpeg" />
@@ -43,30 +46,82 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "MEHTYS",
-        "url": "https://mehtys.techeo.workers.dev/",
-        "logo": "https://mehtys.techeo.workers.dev/mehtys-logo.jpeg",
-        "description": "Early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon, developing practical software products.",
-        "foundingDate": "2024",
-        "founders": [
+        "@graph": [
           {
-            "@type": "Person",
-            "name": "TYSON GARFIELD",
-            "jobTitle": "Co-Founder"
+            "@type": "Organization",
+            "@id": "https://mehtys.techeo.workers.dev/#organization",
+            "name": "MEHTYS",
+            "url": "https://mehtys.techeo.workers.dev/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://mehtys.techeo.workers.dev/mehtys-logo.jpeg"
+            },
+            "image": "https://mehtys.techeo.workers.dev/mehtys-logo.jpeg",
+            "description": "MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote.",
+            "founder": [
+              {
+                "@type": "Person",
+                "name": "TYSON GARFIELD",
+                "jobTitle": "Co-Founder"
+              },
+              {
+                "@type": "Person",
+                "name": "AJMERI KHATOON",
+                "jobTitle": "Co-Founder"
+              }
+            ],
+            "sameAs": [
+              "https://github.com/tysong04/MEHTYS"
+            ],
+            "knowsAbout": [
+              "Software Engineering",
+              "MTCodeBridge",
+              "MTnote",
+              "Developer Tools",
+              "Knowledge Organization"
+            ]
           },
           {
-            "@type": "Person",
-            "name": "AJMERI KHATOON",
-            "jobTitle": "Co-Founder"
+            "@type": "WebSite",
+            "@id": "https://mehtys.techeo.workers.dev/#website",
+            "name": "MEHTYS",
+            "url": "https://mehtys.techeo.workers.dev/",
+            "description": "Official website of MEHTYS, an early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON.",
+            "publisher": {
+              "@id": "https://mehtys.techeo.workers.dev/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://mtnote.techeo.workers.dev/#software",
+            "name": "MTnote",
+            "url": "https://mtnote.techeo.workers.dev/",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "Web",
+            "description": "A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations.",
+            "creator": {
+              "@id": "https://mehtys.techeo.workers.dev/#organization"
+            },
+            "publisher": {
+              "@id": "https://mehtys.techeo.workers.dev/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://mehtys-code-bridge.techeo.workers.dev/#software",
+            "name": "MTCodeBridge",
+            "alternateName": "MTCB",
+            "url": "https://mehtys-code-bridge.techeo.workers.dev/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Web",
+            "description": "A developer tool designed to translate code between programming languages while helping users understand the translated output.",
+            "creator": {
+              "@id": "https://mehtys.techeo.workers.dev/#organization"
+            },
+            "publisher": {
+              "@id": "https://mehtys.techeo.workers.dev/#organization"
+            }
           }
-        ],
-        "knowsAbout": [
-          "Software Engineering",
-          "MTCodeBridge",
-          "MTnote",
-          "Developer Tools",
-          "Knowledge Organization"
         ]
       }
     </script>

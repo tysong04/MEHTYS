@@ -7,7 +7,7 @@ import { ArrowLeft } from 'lucide-react';
 export const NotFoundPage: React.FC = () => {
   return (
     <div className="pt-36 pb-24 min-h-[80vh] flex items-center justify-center bg-[#070d19] px-4">
-      <SEO title="404 — Page Not Found" />
+      <SEO title="404 — Page Not Found" noIndex={true} />
       <div className="text-center max-w-md space-y-6">
         <BrandLogo size={64} animated={true} className="mx-auto" />
         <div className="space-y-2">

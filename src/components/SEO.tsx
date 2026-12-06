@@ -6,15 +6,17 @@ interface SEOProps {
   description?: string;
   keywords?: string;
   image?: string;
+  noIndex?: boolean;
 }
 
 const BASE_URL = 'https://mehtys.techeo.workers.dev';
 
 export const SEO: React.FC<SEOProps> = ({
   title,
-  description = 'MEHTYS is an independent, early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon, building useful software products and practical digital tools.',
+  description = 'MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote.',
   keywords = 'MEHTYS, MTCodeBridge, MTCB, MTnote, technology venture, developer tools, knowledge organizer, Tyson Garfield, Ajmeri Khatoon',
   image = '/mehtys-logo.jpeg',
+  noIndex = false,
 }) => {
   const location = useLocation();
 
@@ -22,11 +24,11 @@ export const SEO: React.FC<SEOProps> = ({
     // Scroll window to top on page navigation
     window.scrollTo({ top: 0, behavior: 'instant' });
 
-    // Set page title
-    const fullTitle = `${title} | MEHTYS`;
+    // Set page title without duplicating brand name
+    const fullTitle = title.includes('MEHTYS') ? title : `${title} | MEHTYS`;
     document.title = fullTitle;
 
-    // Helper to update meta tag content
+    // Helper to update or create meta tag content
     const updateMeta = (name: string, content: string, isProperty = false) => {
       const attribute = isProperty ? 'property' : 'name';
       let tag = document.querySelector(`meta[${attribute}="${name}"]`);
@@ -38,31 +40,44 @@ export const SEO: React.FC<SEOProps> = ({
       tag.setAttribute('content', content);
     };
 
-    // Construct full URLs
-    const currentPath = location.pathname === '/' ? '/' : location.pathname;
-    const fullUrl = `${BASE_URL}${currentPath}`;
+    // Normalize path so canonical and OG URLs match sitemap entries
+    const normalizedPath =
+      location.pathname === '/'
+        ? '/'
+        : location.pathname.replace(/\/+$/, '');
+    const fullUrl = `${BASE_URL}${normalizedPath}`;
     const fullImageUrl = image.startsWith('http') ? image : `${BASE_URL}${image}`;
 
-    // Helper to update or create canonical link tag
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
+    // Manage canonical link tag (omit on noIndex/404 pages to prevent soft-404 canonicals)
+    const existingCanonical = document.querySelector('link[rel="canonical"]');
+    if (noIndex) {
+      if (existingCanonical) {
+        existingCanonical.remove();
+      }
+    } else {
+      const canonical = existingCanonical || document.createElement('link');
       canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
+      canonical.setAttribute('href', fullUrl);
+      if (!existingCanonical) {
+        document.head.appendChild(canonical);
+      }
     }
-    canonical.setAttribute('href', fullUrl);
 
+    updateMeta('title', fullTitle);
     updateMeta('description', description);
     updateMeta('keywords', keywords);
+    updateMeta('robots', noIndex ? 'noindex, nofollow' : 'index, follow');
+
     updateMeta('og:title', fullTitle, true);
     updateMeta('og:description', description, true);
     updateMeta('og:url', fullUrl, true);
     updateMeta('og:image', fullImageUrl, true);
+
     updateMeta('twitter:title', fullTitle);
     updateMeta('twitter:description', description);
     updateMeta('twitter:url', fullUrl);
     updateMeta('twitter:image', fullImageUrl);
-  }, [title, description, keywords, image, location.pathname]);
+  }, [title, description, keywords, image, noIndex, location.pathname]);
 
   return null;
 };

@@ -17,7 +17,7 @@ export const AboutPage: React.FC = () => {
     <div className="pt-28 pb-20 bg-[#060b15]">
       <SEO 
         title="About Us, Founders & Philosophy" 
-        description="Learn about MEHTYS, an early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon. Discover our mission, vision, philosophy, and approach to technology."
+        description="Learn about MEHTYS, an early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON. Discover our mission, vision, philosophy, and approach to technology."
       />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -35,7 +35,7 @@ export const AboutPage: React.FC = () => {
             </span>
           </h1>
           <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed">
-            MEHTYS is an independent, early-stage technology venture currently developing its first software products. We are dedicated to creating useful, accessible digital tools that solve practical problems.
+            MEHTYS is an independent, early-stage technology venture building practical software products. We are dedicated to creating useful, accessible digital tools that solve everyday problems.
           </p>
         </div>
 

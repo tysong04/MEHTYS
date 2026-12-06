@@ -18,8 +18,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="pt-24 pb-16">
       <SEO 
-        title="Early-Stage Technology Venture" 
-        description="MEHTYS is an independent, early-stage technology venture founded by Tyson Garfield and Ajmeri Khatoon, currently developing its first products: MTCodeBridge (MTCB) and MTnote."
+        title="MEHTYS | Early-Stage Technology Venture" 
+        description="MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote."
       />
 
       {/* Hero Section */}
@@ -45,7 +45,7 @@ export const HomePage: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-light">
-                MEHTYS is an independent, early-stage venture currently developing its first software products. We focus on straightforward engineering, practical utility, and software that makes digital work simpler.
+                MEHTYS is an independent, early-stage venture building practical software products. We focus on straightforward engineering, practical utility, and software that makes digital work simpler.
               </p>
 
               {/* Co-Founders Display */}
@@ -119,11 +119,11 @@ export const HomePage: React.FC = () => {
                 CURRENT PRODUCTS
               </div>
               <h2 className="text-3xl font-extrabold text-white">
-                Products in Development
+                Our Live Products
               </h2>
             </div>
             <p className="text-xs font-mono text-slate-400">
-              Our initial development focus
+              Deployed and accessible online
             </p>
           </div>
 

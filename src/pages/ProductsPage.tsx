@@ -13,7 +13,7 @@ export const ProductsPage: React.FC = () => {
     <div className="pt-28 pb-20 bg-[#070d19]">
       <SEO 
         title="Products — MTCodeBridge (MTCB) & MTnote" 
-        description="Discover MEHTYS products currently in development: MTCodeBridge (MTCB) for code translation and MTnote for chat knowledge organization."
+        description="Explore live software products built by MEHTYS: MTCodeBridge (MTCB) for code translation and MTnote for chat knowledge organization."
       />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -25,13 +25,13 @@ export const ProductsPage: React.FC = () => {
             <span>PRODUCT PORTFOLIO</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
-            Software Tools in{' '}
+            Software Products by{' '}
             <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-400 bg-clip-text text-transparent">
-              Development
+              MEHTYS
             </span>
           </h1>
           <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed">
-            MEHTYS is an early-stage technology venture currently focusing its engineering efforts on two software products designed to address specific, everyday workflow needs.
+            MEHTYS is an early-stage technology venture building focused software products designed to address specific, everyday workflow needs.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ export const ProductsPage: React.FC = () => {
                 </div>
               </div>
               <span className="self-start sm:self-auto text-xs font-mono uppercase px-3 py-1 rounded-full bg-cyan-950 text-cyan-300 border border-cyan-800 font-semibold">
-                In Development
+                Live
               </span>
             </div>
 
@@ -111,7 +111,7 @@ export const ProductsPage: React.FC = () => {
                 </div>
               </div>
               <span className="self-start sm:self-auto text-xs font-mono uppercase px-3 py-1 rounded-full bg-indigo-950 text-indigo-300 border border-indigo-800 font-semibold">
-                In Development
+                Live
               </span>
             </div>
 
@@ -162,7 +162,7 @@ export const ProductsPage: React.FC = () => {
             Current Focus & Future Ambitions
           </h3>
           <p className="text-sm text-slate-300 font-light leading-relaxed">
-            As an early-stage technology venture, our current engineering bandwidth is dedicated entirely to completing and validating MTCodeBridge (MTCB) and MTnote. We do not claim active commercial deployments or completed enterprise solutions.
+            As an early-stage technology venture, we focus our engineering efforts on building, maintaining, and continually improving MTCodeBridge (MTCB) and MTnote based on real-world usage. We do not claim enterprise deployments or commercial client contracts.
           </p>
           <p className="text-sm text-slate-300 font-light leading-relaxed">
             Our future ambition is to gradually develop an independent portfolio of practical software tools that streamline digital work, grounded in direct feedback from real users.
