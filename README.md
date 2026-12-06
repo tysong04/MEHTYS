@@ -39,10 +39,10 @@ Gradually develop a portfolio of independent software products that make everyda
 
 ## 🛡️ Brand Identity & Logo
 
-The latest original MEHTYS brand logo artwork is located in:
-- `logo/MEHTYS logo.jpeg`
-- `public/mehtys-logo.jpeg`
-- `src/assets/mehtys-logo.jpeg`
+The latest original MEHTYS brand logo artwork (`MEHTYS LOGO V 2.0`) is located in:
+- `logo/MEHTYS LOGO V 2.0.jpeg`
+- `public/mehtys-logo-v2.jpeg`
+- `src/assets/mehtys-logo-v2.jpeg`
 
 The original artwork, proportions, and metallic finish are preserved with 100% fidelity.
 

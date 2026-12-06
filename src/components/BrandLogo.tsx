@@ -1,5 +1,5 @@
 import React from 'react';
-import mehtysLogo from '../assets/mehtys-logo.jpeg';
+import mehtysLogo from '../assets/mehtys-logo-v2.jpeg';
 
 export interface BrandLogoProps {
   size?: number | string;
@@ -25,7 +25,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       <div 
-        className={`relative flex items-center justify-center shrink-0 transition-transform duration-300 ${
+        className={`relative flex items-center justify-center shrink-0 aspect-square rounded-full bg-black border border-slate-700/60 shadow-lg shadow-black/50 overflow-hidden p-[6%] transition-transform duration-300 ${
           animated ? 'hover:scale-105' : ''
         }`}
         style={dimensionStyle}
@@ -33,7 +33,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         <img
           src={mehtysLogo}
           alt={alt}
-          className={`w-full h-full object-contain rounded-full border border-slate-700/60 shadow-lg shadow-black/50 ${imgClassName}`}
+          className={`w-full h-full object-contain ${imgClassName}`}
           loading="eager"
         />
       </div>

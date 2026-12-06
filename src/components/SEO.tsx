@@ -15,7 +15,7 @@ export const SEO: React.FC<SEOProps> = ({
   title,
   description = 'MEHTYS is an independent, early-stage technology venture founded by TYSON GARFIELD and AJMERI KHATOON, building practical software products including MTCodeBridge (MTCB) and MTnote.',
   keywords = 'MEHTYS, MTCodeBridge, MTCB, MTnote, technology venture, developer tools, knowledge organizer, Tyson Garfield, Ajmeri Khatoon',
-  image = '/mehtys-logo.jpeg',
+  image = '/mehtys-logo-v2.jpeg',
   noIndex = false,
 }) => {
   const location = useLocation();
