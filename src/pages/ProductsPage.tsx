@@ -3,7 +3,7 @@ import SEO from '../components/SEO';
 import { 
   Code2, 
   FileText, 
-  Clock, 
+  ExternalLink, 
   Layers, 
   Lightbulb 
 } from 'lucide-react';
@@ -78,9 +78,19 @@ export const ProductsPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-800/80 flex items-center gap-2.5 text-xs font-mono text-slate-400 bg-slate-950/60 p-3.5 rounded-xl border border-slate-800/60">
-              <Clock className="w-4 h-4 text-cyan-400 shrink-0" />
-              <span className="text-xs">Access link will be available soon.</span>
+            <div className="pt-4 border-t border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <span className="text-xs font-mono text-slate-400 break-all sm:break-normal">
+                https://mehtys-code-bridge.techeo.workers.dev/
+              </span>
+              <a
+                href="https://mehtys-code-bridge.techeo.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 shadow-md shadow-cyan-500/20 transition-all group shrink-0"
+              >
+                <span>Visit MTCodeBridge</span>
+                <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
             </div>
           </div>
 
@@ -124,9 +134,19 @@ export const ProductsPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-800/80 flex items-center gap-2.5 text-xs font-mono text-slate-400 bg-slate-950/60 p-3.5 rounded-xl border border-slate-800/60">
-              <Clock className="w-4 h-4 text-cyan-400 shrink-0" />
-              <span className="text-xs">Access link will be available soon.</span>
+            <div className="pt-4 border-t border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <span className="text-xs font-mono text-slate-400 break-all sm:break-normal">
+                https://mtnote.techeo.workers.dev/
+              </span>
+              <a
+                href="https://mtnote.techeo.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 shadow-md shadow-cyan-500/20 transition-all group shrink-0"
+              >
+                <span>Visit MTnote</span>
+                <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
             </div>
           </div>
 

@@ -15,10 +15,8 @@ Official website for **MEHTYS**, an independent, early-stage technology venture 
 
 The MEHTYS public platform showcases only two focused products currently in active development:
 
-- **MTCodeBridge (MTCB)** *(In Development)*: A developer tool designed to translate code between programming languages while helping users understand the translated output.
-- **MTnote** *(In Development)*: A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations.
-
-> *Note: For products currently under development, access links will be available soon.*
+- **MTCodeBridge (MTCB)** *(In Development)*: A developer tool designed to translate code between programming languages while helping users understand the translated output. ([Launch MTCodeBridge](https://mehtys-code-bridge.techeo.workers.dev/))
+- **MTnote** *(In Development)*: A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations. ([Launch MTnote](https://mtnote.techeo.workers.dev/))
 
 ---
 

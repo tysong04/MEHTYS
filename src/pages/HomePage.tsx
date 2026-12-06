@@ -5,7 +5,7 @@ import BrandLogo from '../components/BrandLogo';
 import { productsData } from '../data/projects';
 import { 
   ArrowRight, 
-  Clock, 
+  ExternalLink, 
   Users, 
   Target, 
   Compass, 
@@ -158,9 +158,16 @@ export const HomePage: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-slate-800/80 flex items-center gap-2 text-xs font-mono text-slate-400 bg-slate-950/60 p-3 rounded-lg border border-slate-800/60">
-                    <Clock className="w-4 h-4 text-cyan-400 shrink-0" />
-                    <span className="text-xs">{product.accessNotice}</span>
+                  <div className="pt-4 border-t border-slate-800/80">
+                    <a
+                      href={product.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-mono text-xs uppercase tracking-wider font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 shadow-md shadow-cyan-500/20 transition-all group"
+                    >
+                      <span>Launch Product</span>
+                      <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    </a>
                   </div>
                 </div>
               );

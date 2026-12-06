@@ -5,7 +5,7 @@ export interface ProductItem {
   category: string;
   description: string;
   status: 'In Development' | 'Prototype' | 'Research' | 'Planned';
-  accessNotice: string;
+  url: string;
 }
 
 export const productsData: ProductItem[] = [
@@ -16,7 +16,7 @@ export const productsData: ProductItem[] = [
     category: 'Developer Tool',
     description: 'A developer tool designed to translate code between programming languages while helping users understand the translated output.',
     status: 'In Development',
-    accessNotice: 'Access link will be available soon.',
+    url: 'https://mehtys-code-bridge.techeo.workers.dev/',
   },
   {
     id: 'mtnote',
@@ -24,6 +24,6 @@ export const productsData: ProductItem[] = [
     category: 'Knowledge Organizer',
     description: 'A knowledge organizer designed to extract, organize and retrieve useful information from exported chat conversations.',
     status: 'In Development',
-    accessNotice: 'Access link will be available soon.',
+    url: 'https://mtnote.techeo.workers.dev/',
   },
 ];
